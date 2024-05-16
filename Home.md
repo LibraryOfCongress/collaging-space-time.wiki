@@ -63,6 +63,8 @@ _Note there are a number of deliverables for the Junior Fellows Program that you
 
 ### Project timeline
 
+See [Timeline]
+
 ### Project team and roles
 
 - ***Brian Foo***, Senior Innovation Technologist and project mentor
@@ -100,6 +102,7 @@ _Note there are a number of deliverables for the Junior Fellows Program that you
 - Our project team (project mentor + 3 Junior Fellows) will have a **daily check-in (time TBD)** to capture any updates, challenges, tasks for the day
 - The **LC Labs team meets twice a week** on Mondays (9:30am EST) and Thursdays (3:30pm EST)
 - We will schedule additional working meetings as needed
+- **We encourage you to meet amongst yourselves too!**
 - The Junior Fellows Program has a number of events/meetings throughout the 10 weeks.
     - There are typically events every Tuesday and Friday at 1pm EST
     - There are "Project Pods" throughout the internship where you will be able to share/hear about Junior Fellow project updates.
