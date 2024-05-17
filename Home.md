@@ -26,8 +26,7 @@ Currently we have [data packages](https://data.labs.loc.gov/packages/) for a wid
 ### Project goals
 
 1. Create one or more visualization or web interface that helps the public understand and use Library data
-2. Engage with new audiences or engage with existing audiences in new ways
-3. Experiment with one or more emerging technology or technical approach that can inform LC Labs work going forward
+2. Experiment with one or more emerging technology or technical approach that can inform LC Labs work going forward
 
 ### Project tasks
 
@@ -35,23 +34,23 @@ Currently we have [data packages](https://data.labs.loc.gov/packages/) for a wid
     - Consider what interests/excites you
     - Consider what would benefit the public if this data was made more available/accessible/useable
     - Consider the challenges/possibilities with working with this data
-2. _(Week 1-2)_ Define one or more audiences that would benefit from this data package.
-    - Be specific (geography, community of practice, age, prior research experience, comfort with technology)
-    - Consider what audiences the Library currently has and doesn't have
-    - Consider novel uses of this data
-3. _(Week 3-4)_ Perform light user research into the defined audience to understand how they might use the data package, and what challenges/barriers they may face when trying to access/use the data package
-    - Ask Library staff if they have encountered these users
-    - Reach out to these users
-    - Find existing work or research by or about these users
-    - We will have an event/workshop on June 20th where we will invite 12 outside experts to use our data
-4. _(Week 5-8)_ Design and develop one or more visualization or web interface they helps the defined audience understand, access, and use the data package
-    - Should use an emerging technology or approach
-    - Perform comparative analyses of potential technologies/approaches used
-5. _(Week 1-9)_ Produce documentation throughout the process, detailing the team's technical, creative, and content decisions
-    - We will need to use the [LC Labs AI Planning Framework](https://libraryofcongress.github.io/labs-ai-framework/) if we use AI or Machine Learning tools
-6. _(Week 9)_ Present the process and outcomes of this project on [Display Day](https://staff.loc.gov/wikis/display/JFP/JFP+Display+Day+%2724+Resource+Page)
+2. _(Week 2-3)_ Brainstorm and research possible data visualization techniques for this data package
+    - Consider what audiences may want to use this data if it were made more accessible/understandable?
+        - What would they want to know about the data? How would they know it was relevant to them? What questions would they ask?
+        - What tools/technologies do they use?
+    - Speak with Library staff who are familiar with this collection/data
+    - Perform research into existing data visualization techniques for a collection like this. What do they do well? What do they lack?
+    - Perform research research into emerging technologies or approaches for processing/analyzing/organizing data like this, e.g. AI/Machine Learning techniques
+    - Create a rough work plan    
+3. _(Week 4-8)_ Design and develop one or more visualization or web interface they helps the defined audience understand, access, and use the data package
+    - Utilize one or more emerging technology or approach
+    - Assess the risks and benefits of emerging technologies/approaches used
+        - We will need to use the [LC Labs AI Planning Framework](https://libraryofcongress.github.io/labs-ai-framework/) if we use AI or Machine Learning tools
+    - Document your design and development decisions    
+4. _(Week 9)_ Present the process and outcomes of this project on [Display Day](https://staff.loc.gov/wikis/display/JFP/JFP+Display+Day+%2724+Resource+Page)
+5. _(After the internship)_ Project mentor will package, publish, and promote the deliverables of this project and keep you posted!
 
-_Note that there will also be general LC Labs support tasks that we will ask you to do throughout the internship. This will account for about 10-20% of your time_
+_Note that there will also be general LC Labs support tasks that we will ask you to do throughout the internship. This includes making general improvements to our data packages. This will account for about 10-20% of your time._
 
 ### Project deliverables
 
@@ -70,7 +69,7 @@ See [Timeline]
 - ***Brian Foo***, Senior Innovation Technologist and project mentor
     - Provide **day-to-day guidance and support** for internship projects and will be the **main point of contact** for interns
     - **Facilitate meetings** with Library staff and external partners
-    - Provide **technical, design, and development support** for project, including support for all tasks relating to data processing, coding, and deploying web interfaces or visualizations to the public
+    - Provide **technical, design, and development support** for project, including support for all tasks relating to data processing, coding, designing, and deploying web interfaces or visualizations to the public
     - Will act as the **project manager**, articulating project goals and tasks and ensuring that we are on track for successful completion 
     - Provide **ongoing feedback** to interns’ work and ensure the work aligns with individual goals
 - **Josh Hadro**, Program Analyst and back-up project mentor

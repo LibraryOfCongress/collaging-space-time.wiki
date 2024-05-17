@@ -8,28 +8,30 @@ This week will be focused on onboarding you to our team and project. Key tasks, 
 
 - Participate in JPP orientation on _Mon 5/20_
 - Familiarize yourself with everything on this page
+- Setup our Github repo and our programming environments
 - Take a look at the [Library's data packages](https://data.labs.loc.gov/packages/)
 - **Required JFP trainings and Learning Roadmaps due** _(Fri 5/24)_
 
 ## Week 2 (5/27 - 5/31) - Brainstorming
 
 - More deeply explore the [Library's data packages](https://data.labs.loc.gov/packages/)
+    - Download the data, try out the [data package notebooks](https://github.com/LibraryOfCongress/data-exploration/blob/master/Data%20Packages/README.md#data-package-notebooks)
 - Brainstorming sessions for: data/collections/audience/technologies to focus on
 - Sketch out some ideas
 - **Rough work plan due** _(Fri 5/31)_
 
-## Week 3 (6/3 - 6/7) - User Research
+## Week 3 (6/3 - 6/7) - Research
 
 - Reach out to Library staff that work with our selected collection
 - Potentially connect with users to understand how they use or would like to use our selected collection/data
-- Continue to sketch ideas
-
-## Week 4 (6/10 - 6/14) - Technology Research
-
 - Investigate and assess emerging technologies and tools that can help visualize our selected collection/data for our audience
-- Continue user research
+- Continue to work more deeply with the data
 - Continue to sketch ideas
-- Start data processing
+
+## Week 4 (6/10 - 6/14) - Mock-ups
+
+- Create more concrete sketches/mock-ups of the visualizations/interfaces we are proposing to develop
+- Setup our development environment and codebase
 - **Revised work plan due** _(Fri 6/14)_
 
 ## Week 5 (6/17 - 6/21) - Prototyping
