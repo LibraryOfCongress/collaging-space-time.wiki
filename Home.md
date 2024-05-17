@@ -10,7 +10,7 @@ _(Note: for most of these links, you will need to access via Citrix)_
     - [Project Portfolios](https://staff.loc.gov/wikis/display/JFP/Project+Portfolios) - Includes information about project pairs
     - [Professional Development + Training](https://staff.loc.gov/wikis/pages/viewpage.action?pageId=175718022)
 - [WebTA](https://cert.loc.gov/webta-lc/) (Time and Attendance System) - You will need to fill this out every two weeks in order to get paid!
-- [ServiceNow](https://loc.servicenowservices.com/selfservice/) - For submitting IT issues/requests. Or call the HelpDesk at **202-707-7727**
+- [ServiceNow](https://loc.servicenowservices.com/selfservice/) - For submitting IT issues/requests.
 - [LC Staff Intranet](https://www.loc.gov/staff/) - Contains links to staff resources
 - [LC Labs website](https://labs.loc.gov/)
 - [LC Data for Exploration](https://data.labs.loc.gov/preview.html) - We will be heavily using these resources during your internship
