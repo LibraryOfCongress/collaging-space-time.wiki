@@ -1,20 +1,5 @@
 # LC Labs JFP24 wiki
 
-## Important links
-
-_(Note: for most of these links, you will need to access via Citrix)_
-
-- Junior Fellows Program Wiki pages
-    - [Program Calendar + Participants](https://staff.loc.gov/wikis/pages/viewpage.action?pageId=175717974)
-    - [Resources + Materials](https://staff.loc.gov/wikis/pages/viewpage.action?pageId=175718083)
-    - [Project Portfolios](https://staff.loc.gov/wikis/display/JFP/Project+Portfolios) - Includes information about project pairs
-    - [Professional Development + Training](https://staff.loc.gov/wikis/pages/viewpage.action?pageId=175718022)
-- [WebTA](https://cert.loc.gov/webta-lc/) (Time and Attendance System) - You will need to fill this out every two weeks in order to get paid!
-- [ServiceNow](https://loc.servicenowservices.com/selfservice/) - For submitting IT issues/requests.
-- [LC Staff Intranet](https://www.loc.gov/staff/) - Contains links to staff resources
-- [LC Labs website](https://labs.loc.gov/)
-- [LC Data for Exploration](https://data.labs.loc.gov/preview.html) - We will be heavily using these resources during your internship
-
 ## Project details
 
 ### Project background
@@ -47,7 +32,7 @@ Currently we have [data packages](https://data.labs.loc.gov/packages/) for a wid
     - Assess the risks and benefits of emerging technologies/approaches used
         - We will need to use the [LC Labs AI Planning Framework](https://libraryofcongress.github.io/labs-ai-framework/) if we use AI or Machine Learning tools
     - Document your design and development decisions    
-4. _(Week 9)_ Present the process and outcomes of this project on [Display Day](https://staff.loc.gov/wikis/display/JFP/JFP+Display+Day+%2724+Resource+Page)
+4. _(Week 9)_ Present the process and outcomes of this project on Display Day
 5. _(After the internship)_ Project mentor will package, publish, and promote the deliverables of this project and keep you posted!
 
 _Note that there will also be general LC Labs support tasks that we will ask you to do throughout the internship. This includes making general improvements to our data packages. This will account for about 10-20% of your time._
@@ -58,7 +43,7 @@ _Note that there will also be general LC Labs support tasks that we will ask you
 2. Code (scripts, Notebooks, source code) and detailed documentation hosted on Github
 3. A presentation for Display Day (one presentation per team member)
 
-_Note there are a number of deliverables for the Junior Fellows Program that you will need to complete throughout the internship. Refer to the deadlines (in purple) on the [Program Calendar](https://staff.loc.gov/wikis/pages/viewpage.action?pageId=175717974)_
+_Note there are a number of deliverables for the Junior Fellows Program that you will need to complete throughout the internship. Refer to the deadlines (in purple) on the JFP's Program Calendar_
 
 ### Project timeline
 
@@ -105,7 +90,7 @@ See [[Timeline]]
 - The Junior Fellows Program has a number of events/meetings throughout the 10 weeks.
     - There are typically events every Tuesday and Friday at 1pm EST
     - There are "Project Pods" throughout the internship where you will be able to share/hear about Junior Fellow project updates.
-    - Refer to the [Program Calendar](https://staff.loc.gov/wikis/pages/viewpage.action?pageId=175717974) for more details
+    - Refer to the JFP's Program Calendar for more details
 
 ## Working and communicating
 
@@ -124,18 +109,6 @@ See [[Timeline]]
 - We will use email ([Outlook](https://outlook.office.com/mail/)) for admininstrative communication, outreach, and scheduling meetings. I will email both your personal and loc.gov for scheduling and administrative stuff.  However, please periodically check your loc.gov email for official communications from JFP and the Library.
 
 ## Library resources
-
-### LC Staff resources
-
-For these, you will need to access inside of Citrix
-
-- [LC Staff Intranet](https://www.loc.gov/staff/) - Contains links to staff resources
-- [LC Staff directory](https://staffdirectory.loc.gov/staffcsd/staff/index.html) - For looking up staff information
-- [LC Wiki (Confluence)](https://staff.loc.gov/wikis/#all-updates) - Internal documentation website
-- [LC Common Acronyms](https://www.loc.gov/staff/dlrc/acronyms.html)
-- [LC Org Charts](https://www.loc.gov/staff/org_charts.html)
-
-### LC Public resources
 
 - [Library of Congress Organizational Chart](https://www.loc.gov/static/portals/about/documents/current-library-org-chart.pdf)
 - [Library of Congress Strategic Plan](https://www.loc.gov/strategic-plan/)
