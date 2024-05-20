@@ -26,7 +26,7 @@ Currently we have [data packages](https://data.labs.loc.gov/packages/) for a wid
     - Speak with Library staff who are familiar with this collection/data
     - Perform research into existing data visualization techniques for a collection like this. What do they do well? What do they lack?
     - Perform research research into emerging technologies or approaches for processing/analyzing/organizing data like this, e.g. AI/Machine Learning techniques
-    - Create a rough work plan    
+    - Create a rough [[Work Plan]]   
 3. _(Week 4-8)_ Design and develop one or more visualization or web interface they helps the defined audience understand, access, and use the data package
     - Utilize one or more emerging technology or approach
     - Assess the risks and benefits of emerging technologies/approaches used
