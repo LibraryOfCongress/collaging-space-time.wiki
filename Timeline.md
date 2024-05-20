@@ -18,7 +18,7 @@ This week will be focused on onboarding you to our team and project. Key tasks, 
     - Download the data, try out the [data package notebooks](https://github.com/LibraryOfCongress/data-exploration/blob/master/Data%20Packages/README.md#data-package-notebooks)
 - Brainstorming sessions for: data/collections/audience/technologies to focus on
 - Sketch out some ideas
-- **Rough work plan due** _(Fri 5/31)_
+- **Rough [[Work Plan]] due** _(Fri 5/31)_
 
 ## Week 3 (6/3 - 6/7) - Research
 
@@ -32,7 +32,7 @@ This week will be focused on onboarding you to our team and project. Key tasks, 
 
 - Create more concrete sketches/mock-ups of the visualizations/interfaces we are proposing to develop
 - Setup our development environment and codebase
-- **Revised work plan due** _(Fri 6/14)_
+- **Revised [[Work Plan]] due** _(Fri 6/14)_
 
 ## Week 5 (6/17 - 6/21) - Prototyping
 
