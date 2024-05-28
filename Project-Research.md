@@ -2,6 +2,18 @@ A space to keep track of things we found during our research
 
 ## Library resources / collections
 
+### Visual collections
+
+You can browse other [visual collections here](https://www.loc.gov/collections/?fa=original-format%3Aphoto%2C+print%2C+drawing&c=160).
+
+* Farm Security Administration - Office of War Information Photograph Collection ([black-and-white](https://www.loc.gov/collections/fsa-owi-black-and-white-negatives/about-this-collection/) and [color photographs](https://www.loc.gov/collections/fsa-owi-color-photographs/about-this-collection/)) - pictorial record of American life between 1935 and 1944 _(BF)_
+* [Carol Highsmith Collection](https://www.loc.gov/collections/carol-m-highsmith/about-this-collection/) - 25+ years of photographing American _(BF)_
+* [WPA Posters Collection](https://www.loc.gov/collections/works-progress-administration-posters/about-this-collection/) - posters produced from 1936 to 1943 by Work Projects Administration (WPA) _(BF)_
+* [World Digital Library](https://www.loc.gov/collections/world-digital-library/about-this-collection/) _(BF)_
+
+
+### Text collections
+
 ## Visualizations, interfaces, and other prior work/references
 
 * [Situating Ourselves in Cultural Heritage ](https://situating.us/) _(AP)_
