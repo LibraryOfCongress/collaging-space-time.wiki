@@ -122,5 +122,3 @@ See [[Project Timeline]] page
 - [Ask a Librarian](https://ask.loc.gov/): Have a research question? Start here first.
 - [Library blogs](https://blogs.loc.gov/): different Library staff maintain different blogs based on specific areas of work
 - [Digital Collections](https://loc.gov/collections/)
-
-[[Visualization inspirations]]
