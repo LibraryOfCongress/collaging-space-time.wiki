@@ -1,5 +1,11 @@
 # LC Labs JFP24 wiki
 
+## Project links
+
+* [[Work Plan]]
+* Project [[Timeline]]
+* [[Project Research]]
+
 ## Project details
 
 ### Project background
