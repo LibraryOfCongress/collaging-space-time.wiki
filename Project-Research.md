@@ -14,9 +14,9 @@ You can browse other [visual collections here](https://www.loc.gov/collections/?
 
 ### Text collections
 
-* [All the manuscript collections transcribed by volunteers](https://crowd.loc.gov/campaigns/completed/)
-* [All the manuscript transcription datasets available for download](https://www.loc.gov/search/?fa=contributor:by+the+people+%28program%29)
-* [Selected Digitized Books](https://www.loc.gov/collections/selected-digitized-books/about-this-collection/)
+* [All the manuscript collections transcribed by volunteers](https://crowd.loc.gov/campaigns/completed/) _(BF)_
+* [All the manuscript transcription datasets available for download](https://www.loc.gov/search/?fa=contributor:by+the+people+%28program%29) _(BF)_
+* [Selected Digitized Books](https://www.loc.gov/collections/selected-digitized-books/about-this-collection/) _(BF)_
 
 ## Visualizations, interfaces, and other prior work/references
 
