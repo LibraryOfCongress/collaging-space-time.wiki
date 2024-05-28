@@ -89,7 +89,12 @@ See [[Project Timeline]] page
     - We have some flexibility within these two weeks, e.g. you can work more one week and less another
     - You are eligible to earn sick leave (4 hours per pay period) after the first pay period
     - You do not earn annual leave, but you can earn "Credit Hours", which are voluntary hours of work beyond the normal workday or workweek. After credit hours are accrued, they can be used for paid time off.
-- Our project team (project mentor + 3 Junior Fellows) will have a **daily check-in (time TBD)** to capture any updates, challenges, tasks for the day
+- Our project team (project mentor + 3 Junior Fellows) will have a **daily check-in at 9:30am EST**. The format will be:
+   - Show-and-tell (share things you found, ideas you have, or things you made)
+   - Questions and challenges (surface any questions/challenges/barriers that came up during your work)
+   - Deep dive (if there's time, deep dive on specific questions/topics or schedule another time to deep dive)
+   - Review to-do's for the day
+   - If Monday, review the to-do's for the week
 - The **LC Labs team meets twice a week** on Mondays (9:30am EST) and Thursdays (3:30pm EST)
 - We will schedule additional working meetings as needed
 - **We encourage you to meet amongst yourselves too!**
