@@ -14,9 +14,13 @@ You can browse other [visual collections here](https://www.loc.gov/collections/?
 
 ### Text collections
 
+You can browse other [manuscript collections here](https://www.loc.gov/collections/?fa=original-format%3Amanuscript%2Fmixed+material&c=160) and [book collections here](https://www.loc.gov/collections/?c=160&fa=original-format:book)
+
 * [All the manuscript collections transcribed by volunteers](https://crowd.loc.gov/campaigns/completed/) _(BF)_
 * [All the manuscript transcription datasets available for download](https://www.loc.gov/search/?fa=contributor:by+the+people+%28program%29) _(BF)_
 * [Selected Digitized Books](https://www.loc.gov/collections/selected-digitized-books/about-this-collection/) _(BF)_
+* [[Chronicling America](https://www.loc.gov/collections/chronicling-america/about-this-collection/)](https://www.loc.gov/collections/chronicling-america/about-this-collection/) - Historic American newspapers _(BF)_
+* [Frederick Douglass Newspapers, 1847 to 1874](https://www.loc.gov/collections/frederick-douglass-newspapers/about-this-collection/) _(BF)_
 
 ## Visualizations, interfaces, and other prior work/references
 
