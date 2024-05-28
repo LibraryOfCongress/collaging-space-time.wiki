@@ -6,4 +6,8 @@ A space to keep track of things we found during our research
 
 * [Situating Ourselves in Cultural Heritage ](https://situating.us/) _(AP)_
 
+
+
 ## Technologies
+
+* [Awesome AI for LAM](https://github.com/AI4LAM/awesome-ai4lam#document-analysis-transcription-and-labeling) _(AP)_
