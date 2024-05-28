@@ -1,5 +1,3 @@
-# Project Timeline
-
 Here's a rough project timeline with key dates and deadlines
 
 ## Week 1 (5/20 - 5/24) - Onboarding
