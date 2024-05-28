@@ -1,6 +1,6 @@
-## Data package used
+## Data package(s) or collection(s) used
 
-Link to an existing [data package](https://data.labs.loc.gov/packages/)
+Link to an existing [data package](https://data.labs.loc.gov/packages/) or [collection](https://www.loc.gov/collections/)
 
 ## Project pitch
 
