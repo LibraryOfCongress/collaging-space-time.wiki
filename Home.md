@@ -3,7 +3,7 @@
 ## Project links
 
 * [[Work Plan]]
-* Project [[Timeline]]
+* [[Project Timeline]]
 * [[Project Research]]
 
 ## Project details
@@ -53,7 +53,7 @@ _Note there are a number of deliverables for the Junior Fellows Program that you
 
 ### Project timeline
 
-See [[Timeline]]
+See [[Project Timeline]] page
 
 ### Project team and roles
 
