@@ -26,8 +26,7 @@ You can browse other [manuscript collections here](https://www.loc.gov/collectio
 ## Visualizations, interfaces, and other prior work/references
 
 * [Situating Ourselves in Cultural Heritage ](https://situating.us/) _(AP)_
-
-
+* [Animal Crossing Art Generator](https://experiments.getty.edu/ac-art-generator/) _(JH)_
 
 ## Technologies
 
