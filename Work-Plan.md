@@ -31,27 +31,21 @@ _End of demo._
 
 The goal is to have students learn about a given image's historical framing. The collage aspect provides an end goal that entices participation, while the gamified/puzzle aspect ensures interaction with the material in a meaningful way.
 
-The project will be broken into three main phases. Phase one and two are somewhat simultaneous. While building the image segmentation and avatar aspect of the deliverable, we will brainstorm the narrative surrounding the game.
+The project will be broken into three main phases. 
 
-There would be two parts of the project (1) the collage tool and (2) the Game....
+Phase 1: Choosing a collection. 
 
-Whilst we work on the project, the first part of the work would be the creation of the collage tool; this would compliment the game and allow users to...
+Phase 2: There are two somewhat simultaneous working parts here. While building the image segmentation and avatar aspect of the deliverable, we will brainstorm the narrative surrounding the game.
 
-The biggest aspect would be making the collage aspect. 
-Working on the narrative part of the game and 
-
-The are some aspects of the project that 
-
-
-Describe in a few sentences what will be created this summer and how this dataset/collection will be made more accessible/understandable/usable. You can include visual aids.
+Phase 3: Coding for the "connective" parts of the game -- the narrative and puzzles.
 
 ## Audience(s) centered
 
-Describe the audience(s) that this project will focus on. Be as specific as possible. Describe possible strategies for connecting and learning about this audience.
-Link to the data pack -- with the potential to incorporate more photos of figures based on civic direction.
+Age group: Later elementary students (4th and 5th grade). There is some "leakage" here into early middle school.
 
+Use case: Civics/history. We envision that this can be part of a specific civiv/history lesson if a teacher wishes. The more likely scenario is an "educational play." (In elementary school, if you finished your work early or are in after school care, we'd be able to play educational games on the computers.)
 
-We would center this about the specific audience... play through the collection and collect attributes for your avatar
+Note: We are still exploring the exact set of images we'll use from the Free to Use and Reuse Collection.
 
 ## Technologies used
 
