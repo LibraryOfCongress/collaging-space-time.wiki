@@ -4,6 +4,33 @@
 
 ## Project pitch
 
+Earlier ideas for this project fell into two categories of interest: (1) a gamified experience of the Library's Free to Use and Reuse Collection and (2) a collage tool that would allow for artistic exploration of the Library's Free to Use and Reuse Collection.
+
+This project will combine both of these ideas, in which there will be a "flat" gamified narrative and activity component that the user will have to play/walkthrough to get to the collage aspect of the game. In other words, the user's end goal is the collage.
+
+Here is an [example](https://mediasmarts.ca/sites/mediasmarts/files/games/reality-check/index.html#/sites/mediasmarts/files/games/reality-check/) of the sort of "flat" gaming experience we are thinking about.
+
+_Here is a brief scenario to demonstrate:_
+
+Screen prompt: On a dark and stormy night, {supervillain we create} enters the museum and swipes all the hats from the paintings!
+
+...Later in the game...
+
+Screen prompt: Someone stole [Jackie Robinson's hat](https://www.loc.gov/resource/ppmsc.00133/)! Complete the following puzzle to help him get it back.
+
+...Later in the game...
+
+Screen prompt: Congratulations! You've found Jackie Robinson's hat!
+Screen Prompt: You've unlocked [Front cover of Jackie Robinson comic book](https://www.loc.gov/resource/ppmsc.00133/). You can now wear Jackie Robinson's hat.
+
+...Later in the game...
+
+Using image segmentation, user can dress their avatar in Jackie Robinson's hat.
+
+_End of demo._
+
+The goal is to have students learn about a given image's historical framing. The collage aspect provides an end goal that entices participation, while the gamified/puzzle aspect ensures interaction with the material in a meaningful way.
+
 There would be two parts of the project (1) the collage tool and (2) the Game....
 
 Whilst we work on the project, the first part of the work would be the creation of the collage tool; this would compliment the game and allow users to...
