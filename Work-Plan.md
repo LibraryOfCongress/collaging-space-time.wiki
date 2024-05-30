@@ -31,6 +31,8 @@ _End of demo._
 
 The goal is to have students learn about a given image's historical framing. The collage aspect provides an end goal that entices participation, while the gamified/puzzle aspect ensures interaction with the material in a meaningful way.
 
+The project will be broken into three main phases. Phase one and two are somewhat simultaneous. While building the image segmentation and avatar aspect of the deliverable, we will brainstorm the narrative surrounding the game.
+
 There would be two parts of the project (1) the collage tool and (2) the Game....
 
 Whilst we work on the project, the first part of the work would be the creation of the collage tool; this would compliment the game and allow users to...
