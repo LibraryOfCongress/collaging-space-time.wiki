@@ -27,6 +27,7 @@ You can browse other [manuscript collections here](https://www.loc.gov/collectio
 
 * [Situating Ourselves in Cultural Heritage ](https://situating.us/) _(AP)_
 * [Animal Crossing Art Generator](https://experiments.getty.edu/ac-art-generator/) _(JH)_
+* [Historical Maps in Minecraft](https://www.nypl.org/blog/2014/05/05/historical-maps-minecraft)
 
 ## Technologies
 
