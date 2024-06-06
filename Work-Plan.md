@@ -10,17 +10,17 @@ This project will combine both of these ideas by having the user create a collag
 
 User enters the collage interface. User selects a city "Main Street" (for example: San Fransisco, 1920s, from the Main Street collection within the Free to Use and Reuse photo collection). A short blurb with a historical fact appears, and the selected image becomes the backdrop for the user's collage. 
 
-Now, the user has a sidebar available to them with Library collection photographs from their chosen city, of historical significance (for example: historical figures, artifacts, flora and fauna, etc). When the user clicks on ...
+Now, the user has a sidebar available to them with Library collection photographs from their chosen city, of historical significance (for example: historical figures, artifacts, flora and fauna, etc). When the user clicks on an image to use in their collage, the image will first show a text pop-up with a little blurb about the photo's history and connection to the city, and then the image will "segment" into different pieces that the user can move around, rotate, and resize in the collage. For example, a photo of a historical figure might segment into the person, the person's hat, and the person's briefcase.
 
-The goal is to have students learn about a given image's historical framing. The collage aspect provides an end goal that entices participation, while the gamified/puzzle aspect ensures interaction with the material in a meaningful way.
+The goal is to have students learn about a city's lesser told history. The collage aspect provides an end goal that entices participation, while the gamified aspect ensures interaction with the material in a meaningful way.
 
 The project will be broken into three main phases. 
 
-Phase 1: Choosing a collection. 
+Phase 1: Selecting the cities and choosing photos -- the research phase.
 
-Phase 2: There are two somewhat simultaneous working parts here. While building the image segmentation and avatar aspect of the deliverable, we will brainstorm the narrative surrounding the game.
+Phase 2: There are two somewhat simultaneous working parts here. The image segmentation and object recognition aspect of the deliverable will involve experimentation with machine learning, while the interface will require different tools to build.
 
-Phase 3: Coding for the "connective" parts of the game -- the narrative and puzzles.
+Phase 3: Testing.
 
 ## Audience(s) centered
 
