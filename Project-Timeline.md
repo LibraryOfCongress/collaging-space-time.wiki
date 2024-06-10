@@ -31,12 +31,14 @@ This week will be focused on onboarding you to our team and project. Key tasks, 
 - Create more concrete sketches/mock-ups of the visualizations/interfaces we are proposing to develop
 - Setup our development environment and codebase
 - **Revised [[Work Plan]] due** _(Fri 6/14)_
+- **Sample/test set of images due**
 
 ## Week 5 (6/17 - 6/21) - Prototyping
 
 - Start prototyping
 - Documentation
 - **LC Data workshop** _(Thu 6/20)_
+- **Milestone: Object detection & segmentation evaluation due**
 
 ## Week 6 (6/24 - 6/28) - Prototyping
 
@@ -49,6 +51,7 @@ This week will be focused on onboarding you to our team and project. Key tasks, 
 
 - User testing
 - Make improvements to prototype
+- **AI/ML Risk Assessment worksheets due**
 
 ## Week 8 (7/8 - 7/12) - Prototyping
 
