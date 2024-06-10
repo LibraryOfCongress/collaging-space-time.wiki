@@ -32,6 +32,7 @@ This week will be focused on onboarding you to our team and project. Key tasks, 
 - Setup our development environment and codebase
 - **Revised [[Work Plan]] due** _(Fri 6/14)_
 - **Sample/test set of images due**
+- **Decide on objects to detect for evaluation + experience**
 
 ## Week 5 (6/17 - 6/21) - Prototyping
 
