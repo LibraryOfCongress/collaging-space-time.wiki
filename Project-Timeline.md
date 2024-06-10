@@ -54,6 +54,7 @@ This week will be focused on onboarding you to our team and project. Key tasks, 
 
 - Finalize prototype
 - Finalize documentation
+- Start display day prep
 - **Final working prototype due** _(Fri 7/12)_
 
 ## Week 9 (7/15 - 7/19) - Presentation
