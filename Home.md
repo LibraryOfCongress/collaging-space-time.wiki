@@ -6,6 +6,7 @@
 * [[Project Timeline]]
 * [[Project Research]]
 * [Meeting Notes](https://github.com/beefoo/lclabs-jfp24/tree/documentation/notes)
+* [[Display Day]]
 
 ## Project details
 
