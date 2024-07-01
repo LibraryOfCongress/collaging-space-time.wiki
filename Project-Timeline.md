@@ -53,13 +53,15 @@ This week will be focused on onboarding you to our team and project. Key tasks, 
 - User testing
 - Make improvements to prototype
 - **AI/ML Risk Assessment worksheets due**
+- **API/Metadata/Detection/segmentation workflows due**
 
 ## Week 8 (7/8 - 7/12) - Prototyping
 
 - Finalize prototype
 - Finalize documentation
 - Start display day prep
-- **Final working prototype due** _(Fri 7/12)_
+- **Final working prototype due** _(Wed 7/10)_
+- **Evaluation documentation due**
 
 ## Week 9 (7/15 - 7/19) - Presentation
 
