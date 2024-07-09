@@ -12,6 +12,6 @@ While each Junior Fellow participated in every aspect of the project, we each to
 2. Machine learning research and experimentation
 3. Prototyping and UI design
 
-I worked primarily with collection development. This entailed looking through the Library's collections and working with the other two Junior Fellows to decide which collections we would like to work with and which collections would both add to the narrative of the tool _and_ work with our chose object detection model. A large part of my work with collection development entailed working with another Junior Fellow to access the Library's API and write a script to save and download images filtered by place and rights restriction
+I worked primarily with collection development. This entailed looking through the Library's collections and working with the other two Junior Fellows to decide which collections we would like to work with and which collections would both add to the narrative of the tool _and_ work with our chose object detection model. A large part of my work with collection development entailed working with another Junior Fellow to access the Library's API and write a script to save and download images filtered by place and rights restrictions; and save metadata associated with the collection items. I then combined wit
 
 ## AP-specific description (~150 words)
