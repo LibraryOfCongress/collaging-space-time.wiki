@@ -1,7 +1,7 @@
 # LC Labs JFP24 wiki
 
-## About this project
-* [[Project Overview]]
+## Project Overview
+* [[About this project]]
 
 ## Project links
 
