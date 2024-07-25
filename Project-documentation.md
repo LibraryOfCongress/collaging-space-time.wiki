@@ -69,7 +69,7 @@ The primary deliverable is *Shortened Title*, an interactive collage tool intend
 The secondary deliverable, is a workflow that shows other developers how to:
 * Access the Library's API to retrieve digitial collections
 * Perform subject/object detection and segmentation
-This secondary deliverable encapsulates our hope that *Shortened Title* will inspire other developers to consider the Library's collections when creating educational tools or games, further incresing the outreach of the Library. See [Workflow](#workflow) for more information.
+This secondary deliverable encapsulates our hope that *Shortened Title* will inspire other developers to consider the Library's collections when creating educational tools or games, further incresing the outreach of the Library. See [Understanding the *Shortened Title* Project Github and Workflow](#understanding-the-shortened-title-project-github-and-workflow) for more information.
 
 # Project Title <a name="project-title"></a>
 
