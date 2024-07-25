@@ -5,6 +5,6 @@ A goal of this project was to use emerging technologies. In alignment with this 
 
 Given the bounding box information from the object detection model, the EfficientSAM model generates a binary mask of an instance (a singular object). To elaborate, the binary mask is a silhouette of the object. While some of the binary masks appeared complete, there were objects whose masks were imperfect, missing features, or contained holes. Before object cutouts could be extracted using the binary masks, [morphological image processing techniques](https://www.cs.auckland.ac.nz/courses/compsci773s1c/lectures/ImageProcessing-html/topic4.html), such as closing, were used to refine the output and contribute to a more complete object cutout.
 
-For further details please refer to the [evaluation](https://github.com/beefoo/lclabs-jfp24/tree/main/evaluation)
+For [further details](https://github.com/beefoo/lclabs-jfp24/tree/main/evaluation)
 
 # Ilayda's and Shauna-kay's portions to come.
