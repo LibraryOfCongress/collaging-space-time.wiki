@@ -11,7 +11,7 @@
     * [The Use and Ethics of Machine Learning](#the-use-and-ethics-of-machine-learning)
         * [Object Detection Evaluation: Faster R-CNN](#object-detection-evaluation-faster-r-cnn)
         * [Object Segmentation Evaluation: EfficentSAM](#object-segmentation-evaluation-efficentsam)
-    * [Understanding the *Collaging through Space and Time* Project Github and Workflow](#understanding-the-shortened-title-project-github-and-workflow)
+    * [Understanding the *Collaging through Space and Time* Project Github and Workflow](#understanding-the-collaging-through-space-and-time-project-github-and-workflow)
     * [Collection Development](#collection-development)
         * [Metadata](#metadata)
 
@@ -34,7 +34,7 @@ The target audience of *Collaging through Space and Time* consists of late-eleme
 * After a history or civics lesson, an instructor works with students to create a group collage that reiterates what they have learned from the lesson.
 * An instructor creates an assingment in which different groups of students create a collage based on something they have learned from a lesson.
 
-These use cases are specific to *Collaging through Space and Time* as a final product. However, *Shortened Title* was also created as an example of how the Library's digital collections can be used to create community-centered projects. See [Background](#background) for more information.
+These use cases are specific to *Collaging through Space and Time* as a final product. However, *Collaging through Space and Time* was also created as an example of how the Library's digital collections can be used to create community-centered projects. See [Background](#background) for more information.
 
 # Background
 
@@ -67,7 +67,7 @@ The primary deliverable is *Collaging through Space and Time*, an interactive co
 The secondary deliverable, is a workflow that shows other developers how to:
 * Access the Library's API to retrieve digitial collections
 * Perform subject/object detection and segmentation
-This secondary deliverable encapsulates our hope that *Collaging through Space and Time* will inspire other developers to consider the Library's collections when creating educational tools or games, further incresing the outreach of the Library. See [Understanding the *Collaging through Space and Time* Project Github and Workflow](#understanding-the-shortened-title-project-github-and-workflow) for more information.
+This secondary deliverable encapsulates our hope that *Collaging through Space and Time* will inspire other developers to consider the Library's collections when creating educational tools or games, further incresing the outreach of the Library. See [Understanding the *Collaging through Space and Time* Project Github and Workflow](#understanding-the-collaging-through-space-and-time-project-github-and-workflow) for more information.
 
 # Collaging through Space and Time: Computer Vision for Creative Explorations of the Library's Digital Collections
 
@@ -133,7 +133,7 @@ However, we were keenly aware of the biases baked into machine learning and the 
 
 In the process of choosing an object detection model, we were particularly concerned with if the model would recognize subjects of various skin tones, if the labeling of such subjects were consistently correct (does the model recognize a darker-skinned persoon as a person?), and if the model's performance would remain consistent regardless of the quality of the image (black and white, sepia-tones, color, etc.).
 
-We took extensive measures to ensure that the machine learning models we incorporated into *Shortened TitleCollaging through Space and Time* would not cause harm to our mostly young demographic or to those of marginlaized identities. You can read more about the testing we did to ensure efficacy in this area in [Object Detection Evaluation: Faster R-CNN](#object-detection-evaluation-faster-r-cnn). You can also view our pre-planning worksheets where we evaluated the risks and benefits of using machine learning below:
+We took extensive measures to ensure that the machine learning models we incorporated into *Collaging through Space and Time* would not cause harm to our mostly young demographic or to those of marginlaized identities. You can read more about the testing we did to ensure efficacy in this area in [Object Detection Evaluation: Faster R-CNN](#object-detection-evaluation-faster-r-cnn). You can also view our pre-planning worksheets where we evaluated the risks and benefits of using machine learning below:
 
 **insert pahse 1**
 **insert pahse 2**
