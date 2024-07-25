@@ -1,4 +1,7 @@
-# Table of Contents
+# DRAFT
+# Collaging through Space and Time: Computer Vision for Creative Explorations of the Library's Digital Collections
+
+## Table of Contents
 * [Overview](#overview)
     * [Audience](#audience)
     * [Use Cases](#use-cases)
@@ -82,7 +85,8 @@ For more information on our collection development policies and decisions, see [
 
 The process to design and develop the user interface for the DC Collage tool initially started with paper and pen sketches. In early sketches and iterations of the idea, the interface was not themed around DC specifically but around cities in general, and there would be a starting screen where the user would select a city to explore. The interface was conceptualized as a more curated, guided experience, with a small number of photos specifically selected for the user to click through for historical fun facts before using the photos in a collage.
 
-**insert images (2)**
+![Development 1](documentation-aids/development-1.png?raw=true)
+![Development 2](documentation-aids/development-2.png?raw=true)
 
 We moved away from this approach, opting for a DC-themed, more exploratory and less curated experience, for three reasons:
 1. Consulting with the Professional Learning and Outreach Initiatives (PLOI) Office helped us realize that a K-12 age group might better appreciate a tool with more creative freedom, allowing for a wider range of use cases.
@@ -93,15 +97,15 @@ For the second round of mock-ups, the interface was now envisioned as a specific
 
 This mock-up was first made in PowerPoint then translated to Figma, where interactivity was added.
 
-**insert images (5)**
+![Figma 5](documentation-aids/figma-5.gif?raw=true)
 
 At this stage, we consulted with the Digital Accessibility team before beginning work on translating the design to web technologies. From the Accessibility team, we were advised on optimally accessible color palettes and text fonts, on creating an adaptable design to the use of different screens and of different use of keyboards, and on including alternative text.
 
-The final web interface was built using the HTML, CSS, and Javascript languages. Certain features were prioritized and others dropped for the time frame. The current web interface is one screen, with the user having access to ten randomly selected images it can shuffle and drag and drop the segmented portions from, and tools such as an undo/redo, save, resize, and more. The user can also click for documentation on the use of AI. Features to be added to the web interface include: links back to the original image, option to save and download the collage, and eventually, ability to filter through images by their metadata.
+The final web interface was built using the HTML, CSS, and Javascript languages. Certain features were prioritized and others dropped for the time frame. For more information on current and future web interface features, see [Features](#features).
 
-**insert image (1)**
+Below is the current iteration of the web interface.
 
-**insert gif of current UI**
+![UI 1](documentation-aids/ui-1.png?raw=true)
 
 ## Features
 
@@ -135,9 +139,9 @@ In the process of choosing an object detection model, we were particularly conce
 
 We took extensive measures to ensure that the machine learning models we incorporated into *Collaging through Space and Time* would not cause harm to our mostly young demographic or to those of marginlaized identities. You can read more about the testing we did to ensure efficacy in this area in [Object Detection Evaluation: Faster R-CNN](#object-detection-evaluation-faster-r-cnn). You can also view our pre-planning worksheets where we evaluated the risks and benefits of using machine learning below:
 
-**insert pahse 1**
-**insert pahse 2**
-**insert pahse 3**
+[Phase I: Use Case Assessment](documentation-aids/documentation-aids/Use_Case_Assessment_Worksheet_2023-jfp-24.pdf)
+[Phase II: Risk Assessment](documentation-aids/PhaseII_Risk_Assessement_-_2023-10-30-draft.pdf)
+[Phase III: Data Assessment](documentation-aids/Data_Assessment_Worksheet_2023-jfp-2024.pdf)
 
 The process of choosing an object segmentation model was much simpler and is explained in [Object Segmentation Evaluation: EfficentSAM](#object-segmentation-evaluation-efficentsam).
 
@@ -147,19 +151,17 @@ In *Object Detection Model Evaluation*, we go through the testing we did with fi
 
 **Note:** Because of its public and governmental nature, the Library cannot work with paid proprietary tools. As such, we were limited to tools that are free.
 
-*insert LOC JF - Model Evaluation*
+[Object Detection Model Evaluation](documentation-aids/object-detection-model-evaluation.pdf)
 
 In *Sample Collection Assessment*, we assess whether the Faster R-CNN object detection model will work well with the quality of images we were hoping to use in *Collaging through Space and Time*. These images were often damaged and not in color.
 
-*insert D2_Sample Collection Assessment*
+[Sample Collection Assessment](documentation-aids/sample-collection-assessment.pdf)
 
 ### Object Segmentation Evaluation: EfficentSAM
 
 A goal of this project was to use emerging technologies. In alignment with this goal, and in addition to using the [Faster R-CNN  model](https://arxiv.org/abs/1506.01497), the [EfficientSAM model](https://arxiv.org/abs/2312.00863) was selected to complete the instance segmentation portion of our workflow. The model was chosen based on its ease of use and popularity within the field of machine learning.
 
 Given the bounding box information from the object detection model, the EfficientSAM model generates a binary mask of an instance (a singular object). To elaborate, the binary mask is a silhouette of the object. While some of the binary masks appeared complete, there were objects whose masks were imperfect, missing features, or contained holes. Before object cutouts could be extracted using the binary masks, [morphological image processing techniques](https://www.cs.auckland.ac.nz/courses/compsci773s1c/lectures/ImageProcessing-html/topic4.html), such as closing, were used to refine the output and contribute to a more complete object cutout.
-
-**insert image with masking and stuff**
 
 ## Understanding the *Collaging through Space and Time* Project Github and Workflow
 
@@ -175,7 +177,7 @@ As with many decisions made in this project, the initial release of this project
 
 Below is a copy of our collection development spreadsheet. Please read the contents of the "Key" sheet thorouhgly to understand the contents of the spreadsheet.
 
-**insert spreadsheet**
+[Collection Spreadsheet](documentation-aids/jfp-collections.ods)
 
 [Metadata](#metadata) contains more information on our collection development process and the python scripting used to access the data necessary to build *Collaging through Space and Time*.
 
@@ -185,15 +187,11 @@ Image metadata from the Library’s digital collections played an important role
 
 To obtain an understanding of the contents of the digital collections pertaining to DC, the Free to Use and Reuse collection’s metadata was used–through the metadata.csv file provided alongside that collection–and organized into a pandas Data Frame containing only images with a location tag of “D.C.”. From there, different categories were visualized, such as the source collection, contributors, and subjects heading, using simple graphs and word clouds. This exploration showed that the Carol Highsmith and National Photo Company collections would be best for collecting more DC images, and that the most common types of images would be of national landmarks, events, and festivals.
 
-**insert images (4)**
+![Metadata 1](documentation-aids/metadata-1.png?raw=true)
+![Metadata 2](documentation-aids/metadata-2.png?raw=true)
+![Metadata 3](documentation-aids/metadata-3.png?raw=true)
+![Metadata 4](documentation-aids/metadata-4.png?raw=true)
 
 Once it came time to build and download images at bulk to create the DC image set, three collections were in use – the Free to Use and Reuse collection, the Carol M Highsmith collection, and the National Photo Company collection. Since only the Free to Use and Reuse collection came with a readily pre-organized metadata csv file, we transitioned into using the Library API and JSON get requests instead. Each image’s URL was obtained from the metadata, and used to download that image, with the resource ID of the image as the download name. This was part 1, step 1 of the final project workflow.
 
 Part 1, step 2 of the project workflow included taking the DC images and downloading select categories of their metadata to a newly created, specially organized JSON file. The categories selected to save were: the resource ID, the title, the image URL, the subjects, the date, the contributor names, the description, the alt text (if available), the source collection, and the original format of the image. Python was used for this task, with the help of the json and requests packages.
-
-
-
-
-
-
-
