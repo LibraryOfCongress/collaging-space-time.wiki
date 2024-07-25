@@ -5,6 +5,11 @@ This project’s focus is to develop an interactive, visual tool to encourage ex
 
 ## ID-specific description (~150 words)
 
+Using the Free to Use and Reuse collection and other photo collections, I wrote Python scripts in Jupyter Notebooks to explore and visualize the photo metadata and curate a collection of photographs, and build JSON files saving the relevant metadata. Through a process of sketches, consultations, and mock-ups, I designed the user interface and built an interactive prototype of the collage tool’s interface, considering audience and accessibility. I consulted on the process of translating the design to a working web interface using HTML, CSS, and JavaScript. 
+
+I also collaborated with my co-Fellows to research and evaluate different machine learning models for object detection/segmentation in images, and to fill out an AI Planning Framework to document and evaluate the risks and benefits of the machine learning technologies tested. 
+
+
 ## SH-specific description (~150 words)
 
 While each Junior Fellow participated in every aspect of the project, we each took on an "unofficial" leadership role concerning the three main tasks of our project. These three tasks are as follows:
