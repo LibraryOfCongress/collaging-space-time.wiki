@@ -5,36 +5,36 @@
 * [Background](#background)
     * [Initial Conception](#initial-conception)
     * [Finalized Conception](#finalized-conception)
-* [Project Title](#project-title)
+* [Collaging through Space and Time: Computer Vision for Creative Explorations of the Library's Digital Collections](#collaging-through-space-and-time-computer-vision-for-creative-explorations-of-the-librarys-digital-collections)
     * [User Interface Design](#user-interface-design)
     * [Features](#features)
     * [The Use and Ethics of Machine Learning](#the-use-and-ethics-of-machine-learning)
         * [Object Detection Evaluation: Faster R-CNN](#object-detection-evaluation-faster-r-cnn)
         * [Object Segmentation Evaluation: EfficentSAM](#object-segmentation-evaluation-efficentsam)
-    * [Understanding the *Shortened Title* Project Github and Workflow](#understanding-the-shortened-title-project-github-and-workflow)
+    * [Understanding the *Collaging through Space and Time* Project Github and Workflow](#understanding-the-shortened-title-project-github-and-workflow)
     * [Collection Development](#collection-development)
         * [Metadata](#metadata)
 
-# Overview <a name="overview"></a>
+# Overview
 
-*Project Title* (*Shortened Title to be Referenced*) is an interactive collage tool that encourages self-directed learning and educational play, allowing students to explore the Washington, D.C. area’s communal history through creative expression.
+*Collaging through Space and Time: Computer Vision for Creative Explorations of the Library's Digital Collections* (*Collaging through Space and Time*) is an interactive collage tool that encourages self-directed learning and educational play, allowing students to explore the Washington, D.C. area’s communal history through creative expression.
 
-## Audience <a name="audience"></a>
+## Audience
 
-The target audience of *Shortened Title* consists of late-elementary to early middle school students and instructors of this age group.
+The target audience of *Collaging through Space and Time* consists of late-elementary to early middle school students and instructors of this age group.
 
-## Use Cases <a name="use-cases"></a>
+## Use Cases
 
-*Shortened Title* is intended to be used primarilly for self-directed learning in a controlled and moderated environment. Below are scenarios of this use case:
-* A student has completed their class assignment before other students. They are directed by an instructor to create a collage using *Shortened Title* and perhaps write a short essay explaining the story behind their collage.
-* A student has completed their class assignment before other students. As a reward, they are allowed by an instructor to use *Shortened Title* while other students finish up their assignment.
-* In an after-school care or before-school care setting, an instructor allows students to create a collage using *Shortened Title* while students await their gardian.
+*Collaging through Space and Time* is intended to be used primarilly for self-directed learning in a controlled and moderated environment. Below are scenarios of this use case:
+* A student has completed their class assignment before other students. They are directed by an instructor to create a collage using *Collaging through Space and Time* and perhaps write a short essay explaining the story behind their collage.
+* A student has completed their class assignment before other students. As a reward, they are allowed by an instructor to use *Collaging through Space and Time* while other students finish up their assignment.
+* In an after-school care or before-school care setting, an instructor allows students to create a collage using *Collaging through Space and Time* while students await their gardian.
 
-*Shortened Title* can also be used for instructor-directed or non-instructor-directed group learning. Below are scenarios of this use case:
+*Collaging through Space and Time* can also be used for instructor-directed or non-instructor-directed group learning. Below are scenarios of this use case:
 * After a history or civics lesson, an instructor works with students to create a group collage that reiterates what they have learned from the lesson.
 * An instructor creates an assingment in which different groups of students create a collage based on something they have learned from a lesson.
 
-These use cases are specific to *Shortened Title* as a final product. However, *Shortened Title* was also created as an example of how the Library's digital collections can be used to create community-centered projects. See [Background](#background) for more information.
+These use cases are specific to *Collaging through Space and Time* as a final product. However, *Shortened Title* was also created as an example of how the Library's digital collections can be used to create community-centered projects. See [Background](#background) for more information.
 
 # Background
 
@@ -50,37 +50,35 @@ A major goal of this project is outreach: making those otherwise isolated from t
 
 The project that the Fellows chose to pursue was heavily influenced by the Fellows’ own experiences with educational tools, such as *Poptropica* and the myriad of games that were on websites like *Cool Math Games* in the late 2000s and 2010s.
 
-## Initial Conception <a name="initial-conception"></a>
+## Initial Conception
 
 An earlier concept for this project involved creating an open-ended adventure and role-playing game that would allow players to go on semi-directed (having a cleary defined narrative and end goal) but open-ended (players can problem-solve and play at their own pace). In this concept, the player would go on a "scavenger hunt," looking for clues and solving puzzles in order to "find" or "unlock" items (which would be drawn from the Library's digital collections). The player would be able to collect aspects of these found items (for example, the hat from an image they found) and store them in some sort of "base" or "backpack" where they could customize their player character. To allow the player to collect aspects of items found in the "scavenger hunt," the Fellows planned to use machine learning to detect and segment objects from the items.
 
 Due to the duration of this project (10 weeks), the Fellows realized they would not have enough time for scripting, design, and user testing. As such, they reconceptualized the project, expanding upon and focusing on the player character customization aspect of the initial idea.
 
-**insert early mockup of this idea**
-
-## Finalized Conception <a name="finalized-conception"></a>
+## Finalized Conception
 
 Rather than using object detection and image segmentation for player character customizations, the Fellows opted to use this technology instead for a more casual, gamified experience. The technology that would be used for the early concept was well positioned to be used in the creation of a collage tool. This tool, like the previous idea, was equally open-ended and could be self- or instructor-directed. It also allowed for a contextualized, but creative exploration of the Library's digital assets and the histories that recorded.
 
 This reconceptualized project can be seen as having a primary and secondary deliverable.
 
-The primary deliverable is *Shortened Title*, an interactive collage tool intended for late elementary to early middle school students. An in-depth explanation of *Shortened Title* is provided in [Shortened Title](#shortened-title).
+The primary deliverable is *Collaging through Space and Time*, an interactive collage tool intended for late elementary to early middle school students. An in-depth explanation of *Collaging through Space and Time* is provided in [Collaging through Space and Time: Computer Vision for Creative Explorations of the Library's Digital Collections](#collaging-through-space-and-time-computer-vision-for-creative-explorations-of-the-librarys-digital-collections).
 
 The secondary deliverable, is a workflow that shows other developers how to:
 * Access the Library's API to retrieve digitial collections
 * Perform subject/object detection and segmentation
-This secondary deliverable encapsulates our hope that *Shortened Title* will inspire other developers to consider the Library's collections when creating educational tools or games, further incresing the outreach of the Library. See [Understanding the *Shortened Title* Project Github and Workflow](#understanding-the-shortened-title-project-github-and-workflow) for more information.
+This secondary deliverable encapsulates our hope that *Collaging through Space and Time* will inspire other developers to consider the Library's collections when creating educational tools or games, further incresing the outreach of the Library. See [Understanding the *Collaging through Space and Time* Project Github and Workflow](#understanding-the-shortened-title-project-github-and-workflow) for more information.
 
-# Project Title <a name="project-title"></a>
+# Collaging through Space and Time: Computer Vision for Creative Explorations of the Library's Digital Collections
 
-*Project Title (Shortened Title)* is an interactive collage tool that allows users to "cut" subjects and objects from images and "paste" them unto a series of pre-selected backgrounds. All images in the current iteration of *Shortened Title* are taken from the following collections:
+*Collaging through Space and Time: Computer Vision for Creative Explorations of the Library's Digital Collections (Collaging through Space and Time)* is an interactive collage tool that allows users to "cut" subjects and objects from images and "paste" them unto a series of pre-selected backgrounds. All images in the current iteration of *Collaging through Space and Time* are taken from the following collections:
 * [National Photo Company Collection](https://www.loc.gov/collections/national-photo-company/)
 * [Carol M. Highsmith Archive Collection](https://www.loc.gov/collections/carol-m-highsmith/)
 * [Free to Use and Reuse Collection](https://www.loc.gov/free-to-use/)
 
 For more information on our collection development policies and decisions, see [Collection Development](#collection-development).
 
-## User Interface Design <a name="user-interface-design"></a>
+## User Interface Design
 
 The process to design and develop the user interface for the DC Collage tool initially started with paper and pen sketches. In early sketches and iterations of the idea, the interface was not themed around DC specifically but around cities in general, and there would be a starting screen where the user would select a city to explore. The interface was conceptualized as a more curated, guided experience, with a small number of photos specifically selected for the user to click through for historical fun facts before using the photos in a collage.
 
@@ -105,9 +103,9 @@ The final web interface was built using the HTML, CSS, and Javascript languages.
 
 **insert gif of current UI**
 
-## Features <a name="features"></a>
+## Features
 
-*Shortened Title*, at the time of launch, will have the following features and capabilities:
+*Collaging through Space and Time*, at the time of launch, will have the following features and capabilities:
 * Hot button linking to documentation detailing our use of AI, ethical considerations and concerns, and the steps taken to mitigate ethical concerns.
 * Hot button linking to a feedback form that allows users to detail concerns they have with the use of AI; issues with subject and object detection, labeling, or segmentation; or general feedback and queries.
 * "About this image" pop-up menu that displays image metadata and links back to the original digital item on the Library's website.
@@ -117,7 +115,7 @@ The final web interface was built using the HTML, CSS, and Javascript languages.
 * An "Image Shuffle" button that allows users to shuffle through available images.
 * A "Background Shuffle" button that allows users to shuffle through available backgrounds/canvases.
 
-We hope to make *Shortened Title* a more dynamic collage tool in the future by adding the following features and capabilities:
+We hope to make *Collaging through Space and Time* a more dynamic collage tool in the future by adding the following features and capabilities:
 * An extended reserve of images to pull from. We are currently pulling from three collections and would like to add more to increase the longevity and enjoyability of the tool.
 * Add a paint tool that will make the collage more customizable and more closely resemble the physical practice of collaging.
 * A "Filter" feature that will allow users to sort images by subject and object.
@@ -127,15 +125,15 @@ We hope to make *Shortened Title* a more dynamic collage tool in the future by a
 * An assortment of frames that allows users customize the borders of their collage.
 * Allowing users to upload their own backgrounds. The goal of this feature is to allow users to combine their own personal experiences with that of history.
 
-## The Use and Ethics of Machine Learning <a name="the-use-and-ethics-of-machine-learning"></a>
+## The Use and Ethics of Machine Learning
 
-For *Shortened Title* to be successful, we needed a tool that would allow us to manipulate images at scale. The ability to detect and segements hundreds (and eventually thousands) of images was possible *because* of machine learning models like Faster R-CNN and EffcientSAM.
+For *Collaging through Space and Time* to be successful, we needed a tool that would allow us to manipulate images at scale. The ability to detect and segements hundreds (and eventually thousands) of images was possible *because* of machine learning models like Faster R-CNN and EffcientSAM.
 
 However, we were keenly aware of the biases baked into machine learning and the dubiousness of ethical data practices surrounding this technology. As you will see in [Object Detection Evaluation: Faster R-CNN](#object-detection-evaluation-faster-r-cnn), we opted to use the Faster R-CNN object detection model, which utilizes the Microsoft Common Objects in Contect (MS COCO) dataset. There are ethical concerns with *how* this dataset was trained and from where the data was retrived, but due to the duration of this project (10 weeks), training a model with our own dataset would not be possible.
 
 In the process of choosing an object detection model, we were particularly concerned with if the model would recognize subjects of various skin tones, if the labeling of such subjects were consistently correct (does the model recognize a darker-skinned persoon as a person?), and if the model's performance would remain consistent regardless of the quality of the image (black and white, sepia-tones, color, etc.).
 
-We took extensive measures to ensure that the machine learning models we incorporated into *Shortened Title* would not cause harm to our mostly young demographic or to those of marginlaized identities. You can read more about the testing we did to ensure efficacy in this area in [Object Detection Evaluation: Faster R-CNN](#object-detection-evaluation-faster-r-cnn). You can also view our pre-planning worksheets where we evaluated the risks and benefits of using machine learning below:
+We took extensive measures to ensure that the machine learning models we incorporated into *Shortened TitleCollaging through Space and Time* would not cause harm to our mostly young demographic or to those of marginlaized identities. You can read more about the testing we did to ensure efficacy in this area in [Object Detection Evaluation: Faster R-CNN](#object-detection-evaluation-faster-r-cnn). You can also view our pre-planning worksheets where we evaluated the risks and benefits of using machine learning below:
 
 **insert pahse 1**
 **insert pahse 2**
@@ -143,19 +141,19 @@ We took extensive measures to ensure that the machine learning models we incorpo
 
 The process of choosing an object segmentation model was much simpler and is explained in [Object Segmentation Evaluation: EfficentSAM](#object-segmentation-evaluation-efficentsam).
 
-### Object Detection Evaluation: Faster R-CNN <a name="object-detection-evaluation-faster-r-cnn"></a>
+### Object Detection Evaluation: Faster R-CNN
 
-In *Document Name*, we go through the testing we did with five different object detection models and explain why we chose to work with the Faster R-CNN object detection model.
+In *Object Detection Model Evaluation*, we go through the testing we did with five different object detection models and explain why we chose to work with the Faster R-CNN object detection model.
 
 **Note:** Because of its public and governmental nature, the Library cannot work with paid proprietary tools. As such, we were limited to tools that are free.
 
 *insert LOC JF - Model Evaluation*
 
-In *Document Name*, we assess whether the Faster R-CNN object detection model will work well with the quality of images we were hoping to use in *Shortened Title*. These images were often damaged and not in color.
+In *Sample Collection Assessment*, we assess whether the Faster R-CNN object detection model will work well with the quality of images we were hoping to use in *Collaging through Space and Time*. These images were often damaged and not in color.
 
 *insert D2_Sample Collection Assessment*
 
-### Object Segmentation Evaluation: EfficentSAM <a name="object-segmentation-evaluation-efficientsam"></a>
+### Object Segmentation Evaluation: EfficentSAM
 
 A goal of this project was to use emerging technologies. In alignment with this goal, and in addition to using the [Faster R-CNN  model](https://arxiv.org/abs/1506.01497), the [EfficientSAM model](https://arxiv.org/abs/2312.00863) was selected to complete the instance segmentation portion of our workflow. The model was chosen based on its ease of use and popularity within the field of machine learning.
 
@@ -163,13 +161,13 @@ Given the bounding box information from the object detection model, the Efficien
 
 **insert image with masking and stuff**
 
-## Understanding the *Shortened Title* Project Github and Workflow <a name="understanding-the-shortened-title-project-github-and-workflow"></a>
+## Understanding the *Collaging through Space and Time* Project Github and Workflow
 
 **working on this**
 
-## Collection Development <a name="collection-development"></a>
+## Collection Development
 
-A major goal of the project is to highlight marginalized histories. We chose to approach this in a more holistic manner, and aimed for *Shortened Title* to capture the complexity of local history.
+A major goal of the project is to highlight marginalized histories. We chose to approach this in a more holistic manner, and aimed for *Collaging through Space and Time* to capture the complexity of local history.
 
 Initiallyy, we wanted to capture two large citities (Washington, D.C. and Chicago, Illinois) and some aspect of rural America. We were drawn to Washingotn, D.C. because of the diversity within its community and history. Chicago also appealed to us for this very reason. Additionally, the Library's digital collections on these citites were vast and we felt we would have more than enough materials to work with. We felt that some aspect of rural America (we were particularly interested in Appalachia) would be good to add because it is not often explored as an aspect of American life and we wanted to highlight marginalized communities within this already marginalized region.
 
@@ -179,9 +177,9 @@ Below is a copy of our collection development spreadsheet. Please read the conte
 
 **insert spreadsheet**
 
-[Metadata](#metadata) contains more information on our collection development process and the python scripting used to access the data necessary to build *Shortened Title*.
+[Metadata](#metadata) contains more information on our collection development process and the python scripting used to access the data necessary to build *Collaging through Space and Time*.
 
-### Metadata <a name="metadata"></a>
+### Metadata
 
 Image metadata from the Library’s digital collections played an important role in this project, including visualizations and exploration to help better understand the collection materials, use of metadata for image filtering and downloading at bulk, and selection of relevant metadata to save from the final image collection used in the DC Collage Tool interface.
 
