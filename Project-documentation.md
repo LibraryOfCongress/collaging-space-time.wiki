@@ -165,6 +165,8 @@ Given the bounding box information from the object detection model, the Efficien
 
 ## Understanding the *Shortened Title* Project Github and Workflow <a name="understanding-the-shortened-title-project-github-and-workflow"></a>
 
+**working on this**
+
 ## Collection Development <a name="collection-development"></a>
 
 A major goal of the project is to highlight marginalized histories. We chose to approach this in a more holistic manner, and aimed for *Shortened Title* to capture the complexity of local history.
